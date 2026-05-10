@@ -51,7 +51,7 @@
 ## 📁 Project Structure
 
 ```
-Unemployment-Analysis-with-Python/
+India-Unemployment-Analysis/
 │
 ├── dashboard/
 │   └── Unemployment_Dashboard.pbix     # 5-page Power BI dashboard
@@ -111,7 +111,7 @@ Unemployment-Analysis-with-Python/
 ```bash
 # 1. Clone
 git clone https://github.com/kananiisha/India-Unemployment-Analysis.git
-cd Unemployment-Analysis-with-Python
+cd India-Unemployment-Analysis
 
 # 2. Install dependencies
 pip install -r requirements.txt
@@ -160,6 +160,6 @@ jupyter notebook Unemployment_Analysis_with_python.ipynb
 
 [📓 Notebook](Unemployment_Analysis_with_python.ipynb) &nbsp;·&nbsp;
 [📊 Dashboard](dashboard/Unemployment_Dashboard.pbix) &nbsp;·&nbsp;
-[🐛 Issues](https://github.com/kananiisha/India-Unemployment-Analysis.git/issues)
+[🐛 Issues](https://github.com/kananiisha/India-Unemployment-Analysis/issues)
 
 </div>
