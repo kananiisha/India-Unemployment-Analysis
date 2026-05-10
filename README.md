@@ -110,7 +110,7 @@ Unemployment-Analysis-with-Python/
 
 ```bash
 # 1. Clone
-git clone https://github.com/kananiisha/Unemployment-Analysis-with-Python.git
+git clone https://github.com/kananiisha/India-Unemployment-Analysis.git
 cd Unemployment-Analysis-with-Python
 
 # 2. Install dependencies
@@ -160,6 +160,6 @@ jupyter notebook Unemployment_Analysis_with_python.ipynb
 
 [📓 Notebook](Unemployment_Analysis_with_python.ipynb) &nbsp;·&nbsp;
 [📊 Dashboard](dashboard/Unemployment_Dashboard.pbix) &nbsp;·&nbsp;
-[🐛 Issues](https://github.com/kananiisha/Unemployment-Analysis-with-Python/issues)
+[🐛 Issues](https://github.com/kananiisha/India-Unemployment-Analysis.git/issues)
 
 </div>
